@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/full-exercise-app/static/css/main.43ebc903.css",
+    "main.js": "/full-exercise-app/static/js/main.e43f92f3.js",
+    "static/js/453.3da6636e.chunk.js": "/full-exercise-app/static/js/453.3da6636e.chunk.js",
+    "index.html": "/full-exercise-app/index.html",
+    "main.43ebc903.css.map": "/full-exercise-app/static/css/main.43ebc903.css.map",
+    "main.e43f92f3.js.map": "/full-exercise-app/static/js/main.e43f92f3.js.map",
+    "453.3da6636e.chunk.js.map": "/full-exercise-app/static/js/453.3da6636e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.43ebc903.css",
+    "static/js/main.e43f92f3.js"
+  ]
+}
